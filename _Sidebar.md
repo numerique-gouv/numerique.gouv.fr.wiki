@@ -1,0 +1,12 @@
+## [Menu](https://github.com/MatthiasFeraga/site-dinsic/wiki)
+### [Gestion du contenu](Edition-de-contenu-par-l'interface-de-Siteleaf)
+* [Organisation de Siteleaf](Organisation-de-Siteleaf)
+* [Création et édition de pages](Création-et-édition-de-pages)
+* [Le language d'édition](Le-Kramdown)
+* [Les styles uniques à la DINSIC](Les-styles-du-site)
+* [La taille des images](La-taille-des-images)
+* [Les images avec légendes](Les-images-avec-légendes)
+### [Bugs connus](Bugs-connus)
+* [Disparition des pages dans Siteleaf](Disparition-des-pages-dans-Siteleaf)
+### [Installation d'un poste](Installer-le-poste-de-travail-d'un-d%C3%A9veloppeur)
+

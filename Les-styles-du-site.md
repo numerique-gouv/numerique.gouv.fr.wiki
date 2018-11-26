@@ -1,0 +1,72 @@
+En plus des possibilités du kramdown et de l'HTML, nous avons développé des styles uniques pour le site de la DINSIC.
+
+## Exemple de fonctionnement
+Ces styles sont appliqués à l'aide de classes que l'on applique à un élément. La plupart des styles s'appliquent à des blocs de textes.
+
+Par exemple:
+
+    > Mon texte
+    {: .mon-style}
+
+De cette façon on applique le style *mon-style* au texte *mon texte*
+
+De cette façon, on peut ajouter n'importe quel style, et même plusieurs à un texte ou une images
+
+    mon texte
+    {: .style1 .style2}
+
+    ![texte alternatif](Lien vers l'image)
+    {: .style-image}
+
+## Les différents styles
+
+### Le chapeau
+C'est le style appliqué par défaut à tous les chapeaux
+
+    .chapeau
+
+### La citation
+
+    .citation
+
+### auteur-citation
+A placé sous une citation pour ajouter l'auteur
+
+    .auteur-citation
+
+### L'encadré
+
+    .encadre
+
+### La mise en exergue
+
+    .exergue
+
+### Le lien important
+Ce style ajoute des triangles de chaque cotés d'un lien
+
+    .lien-important
+
+### La video
+Ce style enlève la bordure autour d'une video
+
+    .video
+
+### Marge sur un contenu
+Ajoute de la marge sur n'importe quel contenu, paragraphe, titre etc
+
+Ecrire `.margin` si vous voulez une marge tout autour ou suivie de `bottom`, `top`, `left`, ou `right`
+puis d'un chiffre allant de '0' (pour aucune marge) à '3'
+
+exemples : 
+
+    .margin-1
+    .margin-left-3
+    .margin-top-0
+
+### Couleur du texte
+    .bleue
+    .noir
+
+### Centrer un contenu
+    .text-center
