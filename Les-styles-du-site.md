@@ -70,3 +70,20 @@ exemples :
 
 ### Centrer un contenu
     .text-center
+
+
+### mettre une couleur de fond sur du texte
+    **Acteurs**
+    {: .titre-couleur .fond-orange}
+
+
+    <style>
+    .titre-couleur > strong {
+    color: #fff;
+    padding-right: 5px;
+    padding-left: 5px;
+    }
+    .fond-orange > strong {
+    background: #FF6326
+    }
+    </style>
