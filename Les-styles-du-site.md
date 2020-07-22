@@ -72,7 +72,7 @@ exemples :
     .text-center
 
 
-### mettre une couleur de fond sur du texte
+### Mettre une couleur de fond sur du texte
     **Acteurs**
     {: .titre-couleur .fond-orange}
 
