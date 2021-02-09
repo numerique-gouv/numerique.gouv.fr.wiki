@@ -87,3 +87,7 @@ exemples :
     background: #FF6326
     }
     </style>
+
+### Taille de police
+Pour une taille normale ajouter la classe 
+    `.font-size-normal`
