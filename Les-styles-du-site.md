@@ -27,7 +27,7 @@ C'est le style appliqué par défaut à tous les chapeaux
 
 ### La citation
 
-    .citation
+    <div class="citation">contenue</div>
 
 ### auteur-citation
 A placé sous une citation pour ajouter l'auteur
@@ -36,11 +36,11 @@ A placé sous une citation pour ajouter l'auteur
 
 ### L'encadré
 
-    .encadre
+    <div class="encadre">contenue</div>
 
 ### La mise en exergue
 
-    .exergue
+    <div class="exergue">contenue</div>
 
 ### Le lien important
 Ce style ajoute des triangles de chaque cotés d'un lien
