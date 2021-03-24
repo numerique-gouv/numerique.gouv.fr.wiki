@@ -6,6 +6,7 @@
 * [Les styles uniques à la DINSIC](Les-styles-du-site)
 * [La taille des images](La-taille-des-images)
 * [Les images avec légendes](Les-images-avec-légendes)
+* [Ajout de vidéos externes](Ajout-de-vidéos-externes)
 ### [Bugs connus](Bugs-connus)
 * [Disparition des pages dans Siteleaf](Disparition-des-pages-dans-Siteleaf)
 ### [Installation d'un poste](Installer-le-poste-de-travail-d'un-d%C3%A9veloppeur)
