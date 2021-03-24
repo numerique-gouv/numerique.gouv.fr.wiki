@@ -91,12 +91,3 @@ exemples :
 ### Taille de police
 Pour une taille normale ajouter la classe 
     `.font-size-normal`
-
-
-### Iframe responsive
-
-    <div class="conteneur-iframe seize-neuvieme">
-    <iframe> sans les propriétés width et height déterminées par le conteneur parent... </iframe>
-    </div>
-
-Ajouter la classe `seize-neuvieme` pour les videos en 16:9 et `quatre-tiers` pour les vidéos en 4:3
