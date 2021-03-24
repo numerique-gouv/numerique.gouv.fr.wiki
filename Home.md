@@ -9,6 +9,7 @@ Le site de la DINSIC permet de mettre en avant les actions, les actualités, les
   * [Les styles uniques à la DINSIC](Les-styles-du-site)
   * [La taille des images](La-taille-des-images)
   * [Les images avec légendes](Les-images-avec-légendes)
+  * [Ajout de vidéos externes](Ajout-de-vidéos-externes)
 2. ### [Bugs connus](Bugs-connus)
   * [Disparition des pages dans Siteleaf](Disparition-des-pages-dans-Siteleaf)
 3. ### [Installation d'un poste](Installer-le-poste-de-travail-d'un-d%C3%A9veloppeur)
