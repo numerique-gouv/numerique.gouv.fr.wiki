@@ -6,7 +6,7 @@ Ces styles sont appliqués à l'aide de classes que l'on applique à un élémen
 Par exemple:
 
     > Mon texte
-    {: .mon-style}
+    {: .mon-style role="presentation" }
 
 De cette façon on applique le style *mon-style* au texte *mon texte*
 
